@@ -1,3 +1,11 @@
+### Trabajo JQuery
+
+Para trabajar con el selector desde JQUERY hay queidentificarlo a travez de el id que este use en el documento HTML. Seguido de esto la interaccion se la realizara en el interior del documento.
+
+    $(document).ready(function () {
+        //Funciones, metodos , Interaccion
+    }
+
 ### Adición Elementos (Jquery)
     var listCar=[
         {
