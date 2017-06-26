@@ -3,6 +3,26 @@
 
 # Bootstrap Select
 
+### Adición Elementos (Jquery)
+    var listCar=[
+        {
+            id:1,
+            name:'Auto'
+        },{
+            id:2,
+            name:'Bus'
+        },{
+            id:3,
+            name:'Camioneta'
+        }
+    ];
+    var selectCar= $('#selectCar');
+    $.each(listCar,function() 
+    {
+        selectCar.append($("<option />").val(this.id).text(this.name));
+    });
+    selectCar.selectpicker('refresh');
+
 ### # URLs
 
 Documentación: https://silviomoreto.github.io/bootstrap-select/
