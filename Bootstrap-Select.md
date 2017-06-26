@@ -1,5 +1,3 @@
-# Bootstrap Select
-
 ### Adición Elementos (Jquery)
     var listCar=[
         {
