@@ -23,6 +23,19 @@
     });
     selectCar.selectpicker('refresh');
 
+### Vaciar Select Jquery
+
+    var selectCar= $('#selectCar');
+    $('#btnCleanSelect').click(function() {
+        selectCar.empty();
+        selectCar.selectpicker('refresh');
+    });
+
+### Resetear Select
+
+    selectCar.val('default');
+    selectCar.selectpicker('refresh');
+ 
 ### # URLs
 
 Documentación: https://silviomoreto.github.io/bootstrap-select/
