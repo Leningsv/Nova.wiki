@@ -1,5 +1,15 @@
+### Adición validaciones Elemento Jquery
 
-# URLs
+    var $txtDecimal = $('#txtDecimal');
+    $txtDecimal.attr({
+        'required': true,
+        'placeholder': elemento.ValorMinimo + ' - ' + elemento.ValorMaximo,
+        'min': elemento.ValorMinimo,
+        'max': elemento.ValorMaximo,                
+        'class': 'form-control'
+    });
+
+### URLs
 
 Validaciones JQuery: https://jqueryvalidation.org/
 
