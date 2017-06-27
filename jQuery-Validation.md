@@ -8,6 +8,13 @@
         'max': elemento.ValorMaximo,                
         'class': 'form-control'
     });
+ 
+### Validacion Solo Numeros Enteros
+
+    var $txtCotizacion = $('#txtCotizacion');
+    $txtCotizacion.attr({
+        'step': '1',
+    });
 
 ### Eliminar validaciones Elemento JQuery
 
