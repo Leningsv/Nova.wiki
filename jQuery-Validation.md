@@ -9,7 +9,7 @@
         'class': 'form-control'
     });
  
-### Validacion Solo Numeros Enteros
+### Validación Solo Numeros Enteros
 
 Con Step se determina el valor multiplo de la validacion. Para el caso de enteros lo ideal es el 1.
 
