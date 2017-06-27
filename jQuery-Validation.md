@@ -1,4 +1,4 @@
-### Adición validaciones Elemento Jquery
+### Adición validaciones Elemento JQuery
 
     var $txtDecimal = $('#txtDecimal');
     $txtDecimal.attr({
@@ -8,6 +8,11 @@
         'max': elemento.ValorMaximo,                
         'class': 'form-control'
     });
+
+### Eliminar validaciones Elemento JQuery
+
+    var $txtDecimal = $('#txtDecimal');
+    $txtDecimal.removeAttr('required');
 
 ### URLs
 
