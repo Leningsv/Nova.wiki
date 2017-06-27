@@ -11,6 +11,8 @@
  
 ### Validacion Solo Numeros Enteros
 
+Con Step se determina el valor multiplo de la validacion. Para el caso de enteros lo ideal es el 1.
+
     var $txtCotizacion = $('#txtCotizacion');
     $txtCotizacion.attr({
         'step': '1',
