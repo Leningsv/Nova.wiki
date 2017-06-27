@@ -1,6 +1,7 @@
 # Puntos a Tratar
+
 1. Bootstrap Select
-1. JQuery Validations
+2. JQuery Validations
 
 
 # URLs
