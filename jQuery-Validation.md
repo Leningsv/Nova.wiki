@@ -3,9 +3,9 @@
     var $txtDecimal = $('#txtDecimal');
     $txtDecimal.attr({
         'required': true,
-        'placeholder': elemento.ValorMinimo + ' - ' + elemento.ValorMaximo,
-        'min': elemento.ValorMinimo,
-        'max': elemento.ValorMaximo,                
+        'placeholder': 'Mensaje..',
+        'min': 0,
+        'max': 99,                
         'class': 'form-control'
     });
  
