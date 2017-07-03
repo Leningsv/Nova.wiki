@@ -17,4 +17,6 @@ Consultas Dinamicas Oracle: https://oracle-base.com/articles/8i/native-dynamic-s
 
 Solo Valores Decimales JQuery: http://www.texotela.co.uk/code/jquery/numeric/
 
-Convercion PDF: https://github.com/cp79shark/Shark.PdfConvert
+Convercion Docx to HTML: https://stackoverflow.com/questions/2266097/convert-from-word-document-to-html
+
+Convercion html to PDF: https://github.com/cp79shark/Shark.PdfConvert
