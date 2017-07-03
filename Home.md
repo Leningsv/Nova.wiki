@@ -16,3 +16,5 @@ Cambio Mensages por Defecto JQueryValidator: http://codig0x22.blogspot.com/2013/
 Consultas Dinamicas Oracle: https://oracle-base.com/articles/8i/native-dynamic-sql
 
 Solo Valores Decimales JQuery: http://www.texotela.co.uk/code/jquery/numeric/
+
+Convercion PDF: https://github.com/cp79shark/Shark.PdfConvert
