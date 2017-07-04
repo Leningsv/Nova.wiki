@@ -83,6 +83,9 @@ Escritura Archivos o Creacion
 
 Para la interaccion de con archivos DOC y DOCX se utilizara las siguientes librerias: using DocumentFormat.OpenXml.Packaging; using DocumentFormat.OpenXml.Wordprocessing; Es muy importante acotar que cuando se para interactuar con estos se establese una conexion. Por lo cual es nesesario que no este abierto los archivos.
 
+El siguiente metodo abre un archivo docx. E interactua con este. La funcionalidad del metodo es buscar parabras claves y remplazarlas. Como entrada tiene un listado de palabras claves las cuales son buscadas en el documento por medio de un codigo, seguido de esto son remplazadas.
+
+
         /// <summary>
         /// Librerias Nesesarias
         /// using DocumentFormat.OpenXml.Packaging;
