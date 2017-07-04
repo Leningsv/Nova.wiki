@@ -22,3 +22,5 @@ Convercion Docx to HTML: https://stackoverflow.com/questions/2266097/convert-fro
 Convercion html to PDF: https://github.com/cp79shark/Shark.PdfConvert
 
 Trabajando con documentos Office: https://github.com/OfficeDev/Open-XML-SDK
+
+Trabajando con documentos Office (Documentacion): https://msdn.microsoft.com/en-us/library/office/bb491088.aspx
