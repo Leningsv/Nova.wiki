@@ -3,6 +3,7 @@
 1. Validacion y Creacion de directorios
 1. Interaccion Archivos
 1. Interaccion Archivos Doc y Docx
+1. Convercion de Docx a PDF
 
 ## Requisistos
 
@@ -152,6 +153,8 @@ El siguiente metodo abre un archivo docx. E interactua con este. La funcionalida
             }
         }
    
+### Convercion de Docx a PDF
+
 # Bibliografia
 
 ### URLs
