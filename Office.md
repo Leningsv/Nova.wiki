@@ -120,7 +120,37 @@ El siguiente metodo abre un archivo docx. E interactua con este. La funcionalida
             return res;
         }
 
+**Metodo de Testeo**
 
+        FormularyService formularyService = new FormularyService();
+        [TestMethod()]
+        public void ProcessFileTest()
+        {
+            try
+            {
+                var listKeyWord = new List<KeyWordFile>() {
+                    new KeyWordFile()
+                    {
+                        Code="«afDia»",
+                        Value="01"
+                    },new KeyWordFile()
+                    {
+                        Code="«afMes»",
+                        Value="Octubre"
+                    },new KeyWordFile()
+                    {
+                        Code="«afAnio»",
+                        Value="17"
+                    }
+                };
+                formularyService.ProcessFile("C:/Users/lsamaniego/Documents/EjemploPlantilla.docx", listKeyWord);
+                Assert.IsTrue(true);
+            }
+            catch (Exception ex)
+            {
+                Assert.Fail();
+            }
+        }
    
 # Bibliografia
 
