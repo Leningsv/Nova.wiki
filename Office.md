@@ -155,7 +155,9 @@ El siguiente metodo abre un archivo docx. E interactua con este. La funcionalida
    
 ### Convercion de Docx a PDF
 
-Para realizar la convercion de Archivos .docx a PPDF se utilizara la siguiente libreria **Microsoft.Office.Interop.Word**. El siguieente codigo inicialmente abre una conexcion con el archivo docx. Seguido de esto se realiza la exportacion al archivo pdf. Para esto se especifica la ruta resultante
+Para realizar la convercion de Archivos .docx a PPDF se utilizara la siguiente libreria **Microsoft.Office.Interop.Word**. El siguieente codigo inicialmente abre una conexcion con el archivo docx. Seguido de esto se realiza la exportacion al archivo pdf. Para esto se especifica la ruta resultante.
+
+**Instalacion:** Buscarlo por el nuget package Manager con el siguiente nombre **Microsoft.Office.Interop.Word**
 
 	//Generacion Archivo PDF
 	Microsoft.Office.Interop.Word.Document wordDocument;
