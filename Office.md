@@ -7,7 +7,7 @@
 
 Para el uso de los metodos, utilizare dos clases. No es nesesario el uso de las mismas.
 
-**AuxFile ** Almacena la Estructura de un Archivo
+**AuxFile** Almacena la Estructura de un Archivo
 
     public class AuxFile
     {
@@ -78,3 +78,8 @@ Escritura Archivos o Creacion
             return res;
         }
    
+# Bibliografia
+
+### URLs
+
+
