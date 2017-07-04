@@ -2,6 +2,7 @@
 
 1. Validacion y Creacion de directorios
 1. Interaccion Archivos
+1. Interaccion Archivos Doc y Docx
 
 ## Requisistos
 
@@ -77,6 +78,46 @@ Escritura Archivos o Creacion
             }
             return res;
         }
+
+### Interaccion Archivos Doc y Docx
+
+Para la interaccion de con archivos DOC y DOCX se utilizara las siguientes librerias: using DocumentFormat.OpenXml.Packaging; using DocumentFormat.OpenXml.Wordprocessing; Es muy importante acotar que cuando se para interactuar con estos se establese una conexion. Por lo cual es nesesario que no este abierto los archivos.
+
+        /// <summary>
+        /// Librerias Nesesarias
+        /// using DocumentFormat.OpenXml.Packaging;
+        /// using DocumentFormat.OpenXml.Wordprocessing;
+        /// </summary>
+        /// <param name="fullPathTempFile">Path del directorio del documento a convertir</param>
+        /// <param name="listKeyWord">Palabras claves a remplazar en el documento</param>
+        /// <returns></returns>
+        public bool ProcessFile(string fullPathTempFile, List<KeyWordFile> listKeyWord)
+        {
+            bool res = false;
+            try
+            {
+                using (WordprocessingDocument doc = WordprocessingDocument.Open(fullPathTempFile, true))
+                {
+                    var body = doc.MainDocumentPart.Document.Body;
+                    foreach (var item in listKeyWord)
+                    {
+                        foreach (var textItem in body.Descendants<Text>().Where(textItem => textItem.Text.Contains(item.Code)))
+                        {
+                            textItem.Text = textItem.Text.Replace(item.Code, item.Value);
+                        }
+                    }                   
+                }
+                res = true;
+            }
+            catch (Exception ex)
+            {
+
+                throw;
+            }
+            return res;
+        }
+
+
    
 # Bibliografia
 
