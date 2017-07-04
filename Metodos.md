@@ -23,7 +23,7 @@ Validacion Directorio
 
 ### Lectura Documento DOC o DOCX y remplazo de campos
 
-/// <summary>
+        /// <summary>
         /// Librerias Nesesarias
         /// using DocumentFormat.OpenXml.Packaging;
         /// using DocumentFormat.OpenXml.Wordprocessing;
