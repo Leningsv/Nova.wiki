@@ -82,7 +82,7 @@ Escritura Archivos o Creacion
 
 ### URLs
 
-**Interaccion con Doc y Docx **
+**Interaccion con Doc y Docx**
 
 **Proyecto (OpenSource):** https://github.com/OfficeDev/Open-XML-SDK
 
