@@ -1,5 +1,7 @@
 ### Adicion Atributos para Validar
 
+Para este trabajo se utlizara la libreria de jquery **jQuery.validator.** Seguido de esto se crea un atributo al cual se le agrega una validacion customizada.
+
     jQuery.validator.addMethod("domain", function (value, element) {
         var flag = false;
         listaCatalogo.forEach(function (catalogo) {
