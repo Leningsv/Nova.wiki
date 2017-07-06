@@ -1,4 +1,20 @@
-Adicion Atributos para Validar
+### Adicion Atributos para Validar
+
+    jQuery.validator.addMethod("domain", function (value, element) {
+        var flag = false;
+        listaCatalogo.forEach(function (catalogo) {
+            if (value.indexOf(catalogo.CTG_VALOR) === 0) {
+                flag = true;
+            }
+        });
+        if (flag) {
+            return this.optional(element) || value;
+        }
+    }, 'Número o tipo de tarjeta no válido.');
+    $('#txtNumeroTarjeta').attr({
+        'domain': true,
+        'required': true,
+    });
 
 ### Adición validaciones Elemento JQuery
 
